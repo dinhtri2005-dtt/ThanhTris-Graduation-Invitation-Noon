@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08182c">
+  <meta name="description" content="Join Đinh Thành Trí to celebrate graduation on Sunday, 27 December 2026 at University of Transport Ho Chi Minh City.">
+  <title>You're Invited | Graduation Celebration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- OPENING: click anywhere to open -->
+  <section class="opening" id="opening" role="button" tabindex="0" aria-label="Open the invitation">
+    <div class="stars" id="stars" aria-hidden="true"></div>
+    <button class="lang-btn" type="button" aria-label="Language / Ngôn ngữ"><span data-l="en">EN</span><span data-l="vi">VI</span></button>
+    <div class="ring r1" aria-hidden="true"></div><div class="ring r2" aria-hidden="true"></div><div class="ring r3" aria-hidden="true"></div>
+    <p class="open-kicker" data-i18n="kicker">A new chapter begins</p>
+    <div class="envelope" id="envelope" aria-hidden="true">
+      <div class="env-back"></div>
+      <div class="letter"><small data-i18n="invited">You're invited</small><b data-i18n="class">Class of 2026</b><i>✦</i></div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <div class="seal">T</div>
+    </div>
+    <h1 class="open-title" data-i18n="title">A moment worth <em>celebrating.</em></h1>
+    <p class="open-copy" data-i18n="tap">Tap anywhere to open your invitation.</p>
+    <button class="btn" id="openButton" type="button" data-i18n="openBtn">Open invitation</button>
+  </section>
+
+  <main id="mainContent" class="hidden">
+    <nav class="nav">
+      <a class="brand" href="#top">TT<span>.</span></a>
+      <div class="nav-links" id="navLinks"><a href="#story" data-i18n="n_story">My journey</a><a href="#details" data-i18n="n_details">The celebration</a><a href="#gallery" data-i18n="n_gallery">Memories</a><a href="#rsvp" data-i18n="n_rsvp">RSVP</a></div>
+      <div class="nav-right"><button class="lang-btn" type="button" aria-label="Language / Ngôn ngữ"><span data-l="en">EN</span><span data-l="vi">VI</span></button><button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button></div>
+    </nav>
+
+    <header class="hero" id="top">
+      <span class="hero-year" aria-hidden="true">2026</span>
+      <div class="hero-content">
+        <p class="hero-lead" data-i18n="lead">The next chapter starts here</p>
+        <p class="hero-sub" data-i18n="sub">Please join me to celebrate my</p>
+        <h1 data-i18n="h1">Graduation <em>Celebration</em></h1>
+        <p class="hero-name">Đinh Thành Trí</p>
+        <p class="hero-uni" data-i18n="uni">University of Transport Ho Chi Minh City</p>
+        <div class="countdown" id="countdown" aria-live="polite">
+          <div><b id="cdD">--</b><span data-i18n="days">days</span></div><div><b id="cdH">--</b><span data-i18n="hours">hours</span></div><div><b id="cdM">--</b><span data-i18n="minutes">minutes</span></div>
+        </div>
+        <p class="countdown-note" id="cdNote" data-i18n="cdNote">until Sunday, 27 December · 2:30 PM</p>
+      </div>
+    </header>
+
+    <section class="section story" id="story">
+      <div class="story-grid">
+        <h2 data-i18n="s_h">Every ending holds a beginning.</h2>
+        <div class="prose">
+          <p data-i18n="s_p1">Three years of lessons, late nights, unexpected challenges, friendships and memories have led to this moment.</p>
+          <p data-i18n="s_p2">As I turn the page to a new chapter, I would be truly happy to have you by my side to celebrate this milestone. Your support has been part of my journey, and this occasion would mean even more with you there.</p>
+          <p class="sign" data-i18n="s_sign">With gratitude,<br><strong>Trí</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote">
+      <p data-i18n="quote">“The tassel was worth <em>the hassle.</em>”</p>
+    </section>
+
+    <section class="section details" id="details">
+      <header class="sec-head center"><h2 data-i18n="d_h">Save the date</h2><p data-i18n="d_p">Sunday, 27 December 2026 · University of Transport Ho Chi Minh City</p></header>
+
+      <article class="ticket">
+        <div class="ticket-cal">
+          <div class="cal" id="cal" aria-label="December 2026, 27th circled"></div>
+          <button class="btn btn-ghost" id="icsButton" type="button" data-i18n="addcal">Add to calendar</button>
+        </div>
+        <div class="ticket-info">
+          <div class="info-row"><span data-i18n="time">Time</span><strong>2:30 PM – 4:30 PM</strong><small data-i18n="arrive">Arrival and gathering</small></div>
+          <div class="info-row"><span data-i18n="venue">Venue</span><strong data-i18n="uni">University of Transport Ho Chi Minh City</strong><small data-i18n="addr">02 Võ Oanh, Thạnh Mỹ Tây, Ho Chi Minh City</small>
+            <a class="link" href="https://www.google.com/maps/search/?api=1&query=Truong+Dai+hoc+Giao+Thong+Van+Tai+TP+Ho+Chi+Minh+02+Vo+Oanh+Thanh+My+Tay" target="_blank" rel="noreferrer" data-i18n="maps">Open venue in Maps ↗</a></div>
+        </div>
+      </article>
+
+      <div class="parking">
+        <h3 data-i18n="park_h">Where to park</h3>
+        <p data-i18n="park_p">Three spots near the venue. Try them in this order.</p>
+        <ol>
+          <li><i>1</i><span>44 Võ Oanh, Thạnh Mỹ Tây, Hồ Chí Minh, Việt Nam</span><a class="link" href="https://maps.app.goo.gl/tu5yMnsAbZ7H71uB6" target="_blank" rel="noreferrer" data-i18n="dir">Directions ↗</a></li>
+          <li><i>2</i><span>36/70 Nguyễn Gia Trí, Thạnh Mỹ Tây, Hồ Chí Minh 700000, Việt Nam</span><a class="link" href="https://maps.app.goo.gl/gSGiq3XtLmRwkkWi6" target="_blank" rel="noreferrer" data-i18n="dir">Directions ↗</a></li>
+          <li><i>3</i><span>168/38A Nguyễn Gia Trí, Thạnh Mỹ Tây, Hồ Chí Minh, Việt Nam</span><a class="link" href="https://maps.app.goo.gl/Vp7EGXtpcAE9cdNA9" target="_blank" rel="noreferrer" data-i18n="dir">Directions ↗</a></li>
+        </ol>
+      </div>
+      <p class="contact" data-i18n="contact">Questions? Call or message <a href="tel:+84917550673">0917 550 673</a></p>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <header class="sec-head"><h2 data-i18n="g_h">Collected memories</h2><p data-i18n="g_p">Some moments deserve to stay a little longer.</p></header>
+      <!-- To add a photo: replace the <div class="ph">…</div> inside a figure with <img src="assets/your-photo.jpg" alt="Describe the photo"> -->
+      <div class="photos">
+        <figure class="frame big"><img src="assets/anh01.jpg" alt="Graduation portrait holding the diploma" style="object-position:50% 35%" loading="lazy"></figure>
+        <figure class="frame"><img src="assets/anh02.jpg" alt="Walking the red carpet in front of the university" style="object-position:50% 65%" loading="lazy"></figure>
+        <figure class="frame"><img src="assets/anh03.jpg" alt="Looking up at the university hall" style="object-position:50% 85%" loading="lazy"></figure>
+        <figure class="frame"><img src="assets/anh04.jpg" alt="A playful pose on the red carpet" style="object-position:50% 60%" loading="lazy"></figure>
+        <figure class="frame"><img src="assets/anh05.jpg" alt="Graduation photo with classmates at night" style="object-position:50% 60%" loading="lazy"></figure>
+        <figure class="frame wide"><img src="assets/anh06.jpg" alt="The sash flowing in front of the university" style="object-position:50% 35%" loading="lazy"></figure>
+        <figure class="frame wide"><img src="assets/anh07.jpg" alt="Classmates holding certificates at an awards ceremony" style="object-position:50% 80%" loading="lazy"></figure>
+        <figure class="frame"><img src="assets/anh08.jpg" alt="Graduation sash and diploma, seen from behind" style="object-position:50% 40%" loading="lazy"></figure>
+        <figure class="frame"><img src="assets/anh09.jpg" alt="Friends striking a pose in uniform" style="object-position:50% 45%" loading="lazy"></figure>
+        <figure class="frame wide"><img src="assets/anh10.jpg" alt="The team lined up in matching polo shirts" style="object-position:50% 55%" loading="lazy"></figure>
+        <figure class="frame wide"><img src="assets/anh11.jpg" alt="Friends posing together on a staircase" style="object-position:50% 35%" loading="lazy"></figure>
+        <figure class="frame wide"><img src="assets/anh12.jpg" alt="Dinner with friends" style="object-position:50% 40%" loading="lazy"></figure>
+        <figure class="frame"><img src="assets/anh13.jpg" alt="Friends in colourful headbands taking a selfie" style="object-position:50% 45%" loading="lazy"></figure>
+        <figure class="frame"><img src="assets/anh14.jpg" alt="Group photo during a company visit" style="object-position:50% 50%" loading="lazy"></figure>
+        <figure class="frame"><img src="assets/anh15.jpg" alt="The whole team in matching polo shirts in a classroom" style="object-position:50% 40%" loading="lazy"></figure>
+        <figure class="frame"><img src="assets/anh16.jpg" alt="Classmates smiling at their desks" style="object-position:60% 50%" loading="lazy"></figure>
+        <figure class="frame banner"><img src="assets/anh17.jpg" alt="A big group photo from the casting event" style="object-position:50% 95%" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <section class="section rsvp" id="rsvp">
+      <div class="rsvp-box">
+        <h2 data-i18n="r_h">Will you join me?</h2>
+        <p class="rsvp-copy" data-i18n="r_copy">It would mean so much to celebrate this milestone together. Please reply when you can.</p>
+        <form id="rsvpForm">
+          <label for="guestName" data-i18n="r_name">Your name</label>
+          <input id="guestName" name="name" placeholder="Your full name" data-i18n-ph="ph_name" autocomplete="name" required>
+          <fieldset>
+            <legend data-i18n="r_att">Will you be attending?</legend>
+            <label class="pill"><input type="radio" name="attendance" value="Joyfully accepts" required><span data-i18n="yes">Joyfully accepts</span></label>
+            <label class="pill"><input type="radio" name="attendance" value="Regretfully declines"><span data-i18n="no">Regretfully declines</span></label>
+          </fieldset>
+          <label for="message" data-i18n="r_msg">A little message (optional)</label>
+          <textarea id="message" name="message" rows="3" placeholder="Leave a note for Trí..." data-i18n-ph="ph_msg"></textarea>
+          <button class="btn" type="submit" data-i18n="send">Send RSVP</button>
+        </form>
+        <p class="thanks hidden" id="thanks" data-i18n="thanks">Thank you! Your email app should have opened. Just press send to finish your RSVP.</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p data-i18n="f_p">Thank you for being part of my story</p>
+      <h2 data-i18n="f_h">See you <em>there.</em></h2>
+      <small data-i18n="f_s">Đinh Thành Trí · Class of 2026</small>
+    </footer>
+  </main>
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer"><img alt=""></dialog>
+  <script src="script.js"></script>
+</body>
+</html>

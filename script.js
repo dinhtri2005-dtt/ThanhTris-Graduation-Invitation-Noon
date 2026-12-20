@@ -2,7 +2,7 @@
 const RSVP_EMAIL = "dinhtri2005@gmail.com";
 // Paste your Google Apps Script web app URL here to save every RSVP to Google Sheets (see SETUP-REPORT.md).
 // If left empty, the RSVP falls back to opening the guest's email app.
-const RSVP_ENDPOINT = "";
+const RSVP_ENDPOINT = "https://script.google.com/macros/s/AKfycbzfLLVd6NU-M3XhmsKaO8YKHQeIUabFdPlTk4lzMlLGdQ-z6LSGt3ICpFFARpW9pbL7/exec";
 const EVENT_START = new Date("2026-12-27T14:30:00+07:00");
 const $ = id => document.getElementById(id);
 
